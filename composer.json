@@ -11,7 +11,8 @@
     "ender/http-kernel": "^0.1",
     "ender/http-foundation": "^0.1",
     "ender/routing": "^0.1",
-    "ender/http-security": "^0.1"
+    "ender/http-security": "^0.1",
+    "ender/asset": "^0.1"
   },
   "autoload": {
     "psr-4": {

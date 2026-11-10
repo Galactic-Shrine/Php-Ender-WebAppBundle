@@ -3,6 +3,8 @@ declare(strict_types=1);
 namespace GalacticShrine\Ender\WebAppBundle;
 
 use GalacticShrine\Ender\FrameworkBundle\FrameworkFactory;
+use GalacticShrine\Ender\Asset\AssetManager;
+use GalacticShrine\Odyssey\Cache\FilesystemCompilationCache;
 use GalacticShrine\Ender\EventDispatcher\EventDispatcher;
 use GalacticShrine\Ender\HttpKernel\Event\ResponseCreatedEvent;
 use GalacticShrine\Ender\Bridge\HttpSecurity\SecurityHeadersListener;
@@ -24,14 +26,22 @@ final class WebAppFactory
         string $TemplatesDirectory,
         bool $LoadDotenv = true,
         string $Locale = 'en',
+        ?string $CacheDirectory = null,
+        string $AssetsPrefix = '/assets',
     ): WebApplication {
         $Runtime = FrameworkFactory::Create($ProjectDirectory, $LoadDotenv);
         $Services = $Runtime->Services();
-        $Odyssey = new Environment(new FilesystemLoader($TemplatesDirectory));
+        $Odyssey = new Environment(
+            new FilesystemLoader($TemplatesDirectory),
+            CompilationCache: $CacheDirectory === null ? null : new FilesystemCompilationCache($CacheDirectory),
+        );
+        $Assets = new AssetManager($AssetsPrefix);
+        $Odyssey->RegisterFilter('asset', static fn (mixed $Path): string => $Assets->Url((string)$Path));
+        $Services->Set(AssetManager::class, $Assets);
         // Translating a key still passes through normal HTML autoescaping.
         $Translator = $Services->Get(TextManager::class);
-        $Odyssey->RegisterFilter('trans', static fn (mixed $Key, string $Domain = 'messages'): string =>
-            $Translator->Translate((string)$Key, [], $Locale, $Domain));
+        $Odyssey->RegisterFilter('trans', static fn (mixed $Key, string $Domain = 'messages', array $Parameters = []): string =>
+            $Translator->Translate((string)$Key, $Parameters, $Locale, $Domain));
         $Adapter = new OdysseyTemplateEngine($Odyssey);
         $Renderer = new TemplateRenderer($Adapter);
         $Services->Set(Environment::class, $Odyssey);
