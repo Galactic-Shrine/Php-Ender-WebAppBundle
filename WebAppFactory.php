@@ -1,5 +1,13 @@
-<?php
-declare(strict_types=1);
+<?php declare(strict_types=1);
+/*
+ * This file is part of Ender\WebAppBundle.
+ *
+ * Copyright (c) Galactic-Shrine <support@galactic-shrine.com> and Contributors
+ *
+ * For the full copyright and license information, please view the LICENSE
+ * file that was distributed with this source code.
+ *
+ */
 namespace GalacticShrine\Ender\WebAppBundle;
 
 use GalacticShrine\Ender\FrameworkBundle\FrameworkFactory;
@@ -18,18 +26,17 @@ use GalacticShrine\Ender\TextManager\TextManager;
 use GalacticShrine\Odyssey\Environment\Environment;
 use GalacticShrine\Odyssey\Loader\FilesystemLoader;
 
-/** Standard Ender web app: Odyssey TE is installed/registered by default. */
-final class WebAppFactory
-{
-    public static function Create(
-        string $ProjectDirectory,
-        string $TemplatesDirectory,
-        bool $LoadDotenv = true,
-        string $Locale = 'en',
-        ?string $CacheDirectory = null,
-        string $AssetsPrefix = '/assets',
-    ): WebApplication {
-        $Runtime = FrameworkFactory::Create($ProjectDirectory, $LoadDotenv);
+/** 
+ * Standard Ender web app: Odyssey TE is installed/registered by default.
+ * 
+ * Application web standard d'Ender : Odyssey TE est installé/enregistré par défaut.
+ */
+final class WebAppFactory {
+
+    public static function Create(string $ProjectDirectory, string $TemplatesDirectory, bool $LoadDotEnv = true, string $Locale = 'en',
+     ?string $CacheDirectory = null, string $AssetsPrefix = '/assets',): WebApplication {
+
+        $Runtime = FrameworkFactory::Create($ProjectDirectory, $LoadDotEnv);
         $Services = $Runtime->Services();
         $Odyssey = new Environment(
             new FilesystemLoader($TemplatesDirectory),
@@ -56,6 +63,7 @@ final class WebAppFactory
         $Events->AddListener(ResponseCreatedEvent::class, new SecurityHeadersListener($Headers));
         $Services->Set(Router::class, $Router);
         $Services->Set(HttpKernel::class, $Kernel);
+        
         return new WebApplication($Runtime, $Router, $Kernel, $Renderer);
     }
 }
