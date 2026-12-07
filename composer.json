@@ -8,11 +8,13 @@
     "ender/framework-bundle": "^0.1",
     "ender/template": "^0.1",
     "ender/odyssey-bridge": "^0.1",
-    "ender/http-kernel": "^0.1",
+    "ender/http-kernel": "^0.1.0-alpha.18",
     "ender/http-foundation": "^0.1",
     "ender/routing": "^0.1",
     "ender/http-security": "^0.1",
-    "ender/asset": "^0.1"
+    "ender/asset": "^0.1",
+    "ender/text-manager": "^0.1",
+    "galactic-shrine/translation-contracts": "^0.1"
   },
   "autoload": {
     "psr-4": {

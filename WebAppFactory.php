@@ -9,6 +9,7 @@
  */
 namespace GalacticShrine\Ender\WebAppBundle;
 
+use GalacticShrine\Translation\Contracts\TranslatorInterface;
 use GalacticShrine\Ender\FrameworkBundle\FrameworkFactory;
 use GalacticShrine\Ender\Asset\AssetManager;
 use GalacticShrine\Odyssey\Cache\FilesystemCompilationCache;
@@ -33,7 +34,7 @@ use GalacticShrine\Odyssey\Loader\FilesystemLoader;
 final class WebAppFactory {
 
     public static function Create(string $ProjectDirectory, string $TemplatesDirectory, bool $LoadDotEnv = true, string $Locale = 'en',
-     ?string $CacheDirectory = null, string $AssetsPrefix = '/assets',): WebApplication {
+     ?string $CacheDirectory = null, string $AssetsPrefix = '/assets', ?\Closure $LocaleResolver = null,): WebApplication {
 
         $Runtime = FrameworkFactory::Create($ProjectDirectory, $LoadDotEnv);
         $Services = $Runtime->Services();
@@ -44,10 +45,6 @@ final class WebAppFactory {
         $Assets = new AssetManager($AssetsPrefix);
         $Odyssey->RegisterFilter('asset', static fn (mixed $Path): string => $Assets->Url((string)$Path));
         $Services->Set(AssetManager::class, $Assets);
-        // Translating a key still passes through normal HTML autoescaping.
-        $Translator = $Services->Get(TextManager::class);
-        $Odyssey->RegisterFilter('trans', static fn (mixed $Key, string $Domain = 'messages', array $Parameters = []): string =>
-            $Translator->Translate((string)$Key, $Parameters, $Locale, $Domain));
         $Adapter = new OdysseyTemplateEngine($Odyssey);
         $Renderer = new TemplateRenderer($Adapter);
         $Services->Set(Environment::class, $Odyssey);
@@ -56,7 +53,12 @@ final class WebAppFactory {
 
         $Router = new Router();
         $Events = $Services->Get(EventDispatcher::class);
-        $Kernel = new HttpKernel($Router, Events: $Events, Translator: $Translator, Locale: $Locale);
+        $Services->Set(TranslatorInterface::class, $Services->Get(TextManager::class));
+        $Kernel = new HttpKernel($Router, Events: $Events, Translator: $Services->Get(TranslatorInterface::class),
+            Locale: $Locale, LocaleResolver: $LocaleResolver);
+        // The active request supplies the locale and Odyssey still autoescapes the result.
+        $Odyssey->RegisterFilter('trans', static fn (mixed $Key, string $Domain = 'messages', array $Parameters = []): string =>
+            $Services->Get(TranslatorInterface::class)->Translate((string)$Key, $Parameters, $Kernel->Locale(), $Domain));
         $Headers = new SecurityHeadersMiddleware();
         $Kernel->AddMiddleware($Headers);
         $Events->AddListener(ResponseCreatedEvent::class, new SecurityHeadersListener($Headers));
