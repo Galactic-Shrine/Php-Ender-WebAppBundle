@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">ইংরেজি</text>
+  <text key="language.name.es">স্প্যানিশ</text>
+  <text key="language.name.fr">ফরাসি</text>
+  <text key="language.name.it">ইতালীয়Name</text>
+  <text key="language.name.ja">জাপানি</text>
+  <text key="language.name.pt">পর্তুগীজName</text>
+  <text key="locale.selector.title">একটি ভাষা নির্বাচন করুন</text>
+  <text key="locale.selector.close">বন্ধ</text>
+  <text key="locale.selector.current">বর্তমান ভাষা</text>
+</translations>

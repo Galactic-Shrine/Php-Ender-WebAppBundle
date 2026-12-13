@@ -1,0 +1,11 @@
+{
+  "language.name.en": "英語",
+  "language.name.es": "スペイン語",
+  "language.name.fr": "フランス語",
+  "language.name.it": "イタリア語",
+  "language.name.ja": "日本語",
+  "language.name.pt": "ポルトガル語",
+  "locale.selector.title": "言語を選択",
+  "locale.selector.close": "閉じる",
+  "locale.selector.current": "現在の言語"
+}

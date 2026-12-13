@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="dz" datatype="plaintext" original="LocaleName">
+    <body>
+      <trans-unit id="language.name.en">
+        <source>language.name.en</source>
+        <target>ཨིང་ལིཤ་ཁ</target>
+      </trans-unit>
+      <trans-unit id="language.name.es">
+        <source>language.name.es</source>
+        <target>ཨིས་པེ་ནིཤ་ཁ</target>
+      </trans-unit>
+      <trans-unit id="language.name.fr">
+        <source>language.name.fr</source>
+        <target>ཕྲནཅ་ཁ</target>
+      </trans-unit>
+      <trans-unit id="language.name.it">
+        <source>language.name.it</source>
+        <target>ཨི་ཊ་ལི་ཡཱན་ཁ</target>
+      </trans-unit>
+      <trans-unit id="language.name.ja">
+        <source>language.name.ja</source>
+        <target>ཇཱ་པཱ་ནིས་ཁ</target>
+      </trans-unit>
+      <trans-unit id="language.name.pt">
+        <source>language.name.pt</source>
+        <target>པོར་ཅུ་གིས་ཁ</target>
+      </trans-unit>
+      <trans-unit id="locale.selector.title">
+        <source>locale.selector.title</source>
+        <target>སྐད་ཡིག་ཅིག་གདམ་ཁ་རྐྱབས།</target>
+      </trans-unit>
+      <trans-unit id="locale.selector.close">
+        <source>locale.selector.close</source>
+        <target>ཁ་བསྡམས།</target>
+      </trans-unit>
+      <trans-unit id="locale.selector.current">
+        <source>locale.selector.current</source>
+        <target>ད་ལྟོའི་སྐད་ཡིག</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

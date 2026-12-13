@@ -1,0 +1,11 @@
+{
+  "language.name.en": "английский",
+  "language.name.es": "испанский",
+  "language.name.fr": "французский",
+  "language.name.it": "итальянский",
+  "language.name.ja": "японский",
+  "language.name.pt": "португальский",
+  "locale.selector.title": "Выберите язык",
+  "locale.selector.close": "Закрыть",
+  "locale.selector.current": "Современный язык"
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Engleski</text>
+  <text key="language.name.es">Španjolski</text>
+  <text key="language.name.fr">Francuski</text>
+  <text key="language.name.it">Italija</text>
+  <text key="language.name.ja">japanski</text>
+  <text key="language.name.pt">portugalski</text>
+  <text key="locale.selector.title">Izaberite jezik</text>
+  <text key="locale.selector.close">blizu</text>
+  <text key="locale.selector.current">Trenutačni jezik</text>
+</translations>

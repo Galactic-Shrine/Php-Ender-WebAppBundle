@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">İngilizce</text>
+  <text key="language.name.es">İspanyolca</text>
+  <text key="language.name.fr">Fransızca</text>
+  <text key="language.name.it">İtalyanca</text>
+  <text key="language.name.ja">Japonca</text>
+  <text key="language.name.pt">Portekizce</text>
+  <text key="locale.selector.title">Dil seçin</text>
+  <text key="locale.selector.close">Kapat</text>
+  <text key="locale.selector.current">Geçerli dil</text>
+</translations>

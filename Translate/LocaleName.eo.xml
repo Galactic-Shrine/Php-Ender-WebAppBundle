@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Angla angla</text>
+  <text key="language.name.es">Hispana hispano</text>
+  <text key="language.name.fr">Franca franca</text>
+  <text key="language.name.it">Itala itala</text>
+  <text key="language.name.ja">Japanaj japanoj</text>
+  <text key="language.name.pt">Portugala portugala</text>
+  <text key="locale.selector.title">Elektu lingvon</text>
+  <text key="locale.selector.close">Proksime proksime</text>
+  <text key="locale.selector.current">Nuna lingvo</text>
+</translations>

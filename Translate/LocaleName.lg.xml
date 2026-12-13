@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Kino</text>
+  <text key="language.name.es">Kino</text>
+  <text key="language.name.fr">Kino</text>
+  <text key="language.name.it">Kino</text>
+  <text key="language.name.ja">Kino</text>
+  <text key="language.name.pt">Kino</text>
+  <text key="locale.selector.title">WOO</text>
+  <text key="locale.selector.close">Buli</text>
+  <text key="locale.selector.current">Kino</text>
+</translations>

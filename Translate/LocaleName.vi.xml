@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Tiếng Anh</text>
+  <text key="language.name.es">Tây Ban Nha</text>
+  <text key="language.name.fr">PhápName</text>
+  <text key="language.name.it">ÝName</text>
+  <text key="language.name.ja">Nhật Bản</text>
+  <text key="language.name.pt">Bồ Đào Nha</text>
+  <text key="locale.selector.title">Chọn một ngôn ngữ</text>
+  <text key="locale.selector.close">Đóng</text>
+  <text key="locale.selector.current">Ngôn ngữ hiện thời</text>
+</translations>

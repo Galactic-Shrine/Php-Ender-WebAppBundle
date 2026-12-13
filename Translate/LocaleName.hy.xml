@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">անգլերեն</text>
+  <text key="language.name.es">անգլերեն</text>
+  <text key="language.name.fr">Ֆրանսիական</text>
+  <text key="language.name.it">Իտալիա</text>
+  <text key="language.name.ja">անգլ.՝ Japanese</text>
+  <text key="language.name.pt">անգլ.՝ Portuguese</text>
+  <text key="locale.selector.title">Ընտրեք լեզուն</text>
+  <text key="locale.selector.close">մոտենում</text>
+  <text key="locale.selector.current">Հիմնական լեզուներ</text>
+</translations>

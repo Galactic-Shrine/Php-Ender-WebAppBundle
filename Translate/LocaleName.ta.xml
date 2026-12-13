@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">English ஆங்கிலம்</text>
+  <text key="language.name.es">ஸ்பானிஷ்</text>
+  <text key="language.name.fr">பிரான்ஸ்</text>
+  <text key="language.name.it">இத்தாலியன்</text>
+  <text key="language.name.ja">ஜப்பான்</text>
+  <text key="language.name.pt">ஸ்பானிஷ்</text>
+  <text key="locale.selector.title">ஒரு மொழி தேர்வு</text>
+  <text key="locale.selector.close">அருகில்</text>
+  <text key="locale.selector.current">Current மொழி</text>
+</translations>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="vi" datatype="plaintext" original="LocaleName">
+    <body>
+      <trans-unit id="language.name.en"><source>English</source><target>Tiếng Anh</target></trans-unit>
+      <trans-unit id="language.name.es"><source>Spanish</source><target>Tây Ban Nha</target></trans-unit>
+      <trans-unit id="language.name.fr"><source>French</source><target>PhápName</target></trans-unit>
+      <trans-unit id="language.name.it"><source>Italian</source><target>ÝName</target></trans-unit>
+      <trans-unit id="language.name.ja"><source>Japanese</source><target>Nhật Bản</target></trans-unit>
+      <trans-unit id="language.name.pt"><source>Portuguese</source><target>Bồ Đào Nha</target></trans-unit>
+      <trans-unit id="locale.selector.title"><source>Choose a language</source><target>Chọn một ngôn ngữ</target></trans-unit>
+      <trans-unit id="locale.selector.close"><source>Close</source><target>Đóng</target></trans-unit>
+      <trans-unit id="locale.selector.current"><source>Current language</source><target>Ngôn ngữ hiện thời</target></trans-unit>
+    </body>
+  </file>
+</xliff>

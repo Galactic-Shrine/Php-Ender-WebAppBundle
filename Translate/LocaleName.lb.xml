@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Englisch</text>
+  <text key="language.name.es">Spaniell</text>
+  <text key="language.name.fr">Franséisch</text>
+  <text key="language.name.it">Italienesch</text>
+  <text key="language.name.ja">Japanesch</text>
+  <text key="language.name.pt">Portugalesch</text>
+  <text key="locale.selector.title">Wäert eng Sprache</text>
+  <text key="locale.selector.close">Kéier</text>
+  <text key="locale.selector.current">Aktuell Sprog</text>
+</translations>

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="{{ locale }}" dir="auto">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ status }} · {{ message }}</title>
+</head>
+<body>
+    <main data-ender-error="{% block ErrorCode %}default{% endblock %}">
+        {% block Content %}<h1>{{ status }} · {{ message }}</h1>{% endblock %}
+    </main>
+</body>
+</html>

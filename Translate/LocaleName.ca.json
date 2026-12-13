@@ -1,0 +1,11 @@
+{
+  "language.name.en": "Anglès",
+  "language.name.es": "EspanyolName",
+  "language.name.fr": "FrancèsName",
+  "language.name.it": "ItaliàName",
+  "language.name.ja": "JaponèsQFontDatabase",
+  "language.name.pt": "PortuguèsName",
+  "locale.selector.title": "Escolliu un idioma",
+  "locale.selector.close": "Tanca",
+  "locale.selector.current": "Idioma actual"
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">İngilis dili</text>
+  <text key="language.name.es">İspaniya</text>
+  <text key="language.name.fr">Fransız</text>
+  <text key="language.name.it">Rusiya</text>
+  <text key="language.name.ja">Yaponiya</text>
+  <text key="language.name.pt">Axtar</text>
+  <text key="locale.selector.title">Bir dil seçin</text>
+  <text key="locale.selector.close">Qeydiyyat</text>
+  <text key="locale.selector.current">İngilis dili</text>
+</translations>

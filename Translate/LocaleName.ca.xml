@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Anglès</text>
+  <text key="language.name.es">EspanyolName</text>
+  <text key="language.name.fr">FrancèsName</text>
+  <text key="language.name.it">ItaliàName</text>
+  <text key="language.name.ja">JaponèsQFontDatabase</text>
+  <text key="language.name.pt">PortuguèsName</text>
+  <text key="locale.selector.title">Escolliu un idioma</text>
+  <text key="locale.selector.close">Tanca</text>
+  <text key="locale.selector.current">Idioma actual</text>
+</translations>

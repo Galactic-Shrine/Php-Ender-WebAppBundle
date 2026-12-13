@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Ngena ngemvume</text>
+  <text key="language.name.es">TITSaholic</text>
+  <text key="language.name.fr">TITSaholic</text>
+  <text key="language.name.it">TITSaholic</text>
+  <text key="language.name.ja">TITSaholic</text>
+  <text key="language.name.pt">TITSaholic</text>
+  <text key="locale.selector.title">Ngena ngemvume</text>
+  <text key="locale.selector.close">TITSaholic</text>
+  <text key="locale.selector.current">Ngena ngemvume</text>
+</translations>

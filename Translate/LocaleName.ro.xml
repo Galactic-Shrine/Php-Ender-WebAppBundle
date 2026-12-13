@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Engleză</text>
+  <text key="language.name.es">Spaniolă</text>
+  <text key="language.name.fr">Franceză</text>
+  <text key="language.name.it">Italiană</text>
+  <text key="language.name.ja">Japoneză</text>
+  <text key="language.name.pt">Portugheză</text>
+  <text key="locale.selector.title">Alege o limbă</text>
+  <text key="locale.selector.close">Închide</text>
+  <text key="locale.selector.current">Limba curentă</text>
+</translations>

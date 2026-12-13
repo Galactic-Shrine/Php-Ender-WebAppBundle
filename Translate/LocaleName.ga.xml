@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Gaeilge agus Béarla</text>
+  <text key="language.name.es">riachtanais uisce: measartha</text>
+  <text key="language.name.fr">Franc na hEilvéise</text>
+  <text key="language.name.it">cineál gas: in airde</text>
+  <text key="language.name.ja">cineál gas: in airde</text>
+  <text key="language.name.pt">cineál bláthanna pota: tor</text>
+  <text key="locale.selector.title">Roghnaigh teanga</text>
+  <text key="locale.selector.close">Dún na nGall</text>
+  <text key="locale.selector.current">An teanga reatha</text>
+</translations>

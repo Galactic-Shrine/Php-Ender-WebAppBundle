@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">英文</text>
+  <text key="language.name.es">西班牙文</text>
+  <text key="language.name.fr">法文</text>
+  <text key="language.name.it">義大利文</text>
+  <text key="language.name.ja">日文</text>
+  <text key="language.name.pt">葡萄牙文</text>
+  <text key="locale.selector.title">選擇語言</text>
+  <text key="locale.selector.close">關閉</text>
+  <text key="locale.selector.current">目前語言</text>
+</translations>

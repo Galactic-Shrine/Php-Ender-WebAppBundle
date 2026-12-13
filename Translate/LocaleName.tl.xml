@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Tagalog</text>
+  <text key="language.name.es">Kastila</text>
+  <text key="language.name.fr">Pranses</text>
+  <text key="language.name.it">Italyano</text>
+  <text key="language.name.ja">Hapones</text>
+  <text key="language.name.pt">Portuges</text>
+  <text key="locale.selector.title">Pumili ng wika</text>
+  <text key="locale.selector.close">Malapit</text>
+  <text key="locale.selector.current">Kasalukuyang wika</text>
+</translations>

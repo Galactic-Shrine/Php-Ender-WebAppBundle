@@ -1,0 +1,44 @@
+.ender-language {
+  --language-accent: var(--locale-accent, LinkText);
+  --language-surface: var(--locale-surface, Canvas);
+  --language-text: var(--locale-text, CanvasText);
+  color: inherit;
+}
+.ender-language-symbols { position: absolute; width: 0; height: 0; overflow: hidden; }
+.ender-language button { font: inherit; cursor: pointer; }
+.ender-language-trigger {
+  display: inline-flex; align-items: center; gap: .55rem; min-height: 44px;
+  padding: .35rem .7rem; border: 1px solid currentColor; border-radius: .55rem;
+  color: inherit; background: transparent;
+}
+.ender-language-trigger svg { width: 1.15rem; height: 1.15rem; fill: currentColor; }
+.ender-language-dialog {
+  box-sizing: border-box; width: min(32rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem);
+  padding: clamp(1rem, 3vw, 1.65rem); margin: auto;
+  border: 1px solid var(--language-accent); border-radius: .85rem;
+  background: var(--language-surface); color: var(--language-text);
+}
+.ender-language-dialog::backdrop { background: rgb(0 0 0 / .65); }
+.ender-language-head { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.ender-language-head h2 { margin: 0; font-size: 1.25rem; }
+.ender-language-close {
+  width: 44px; height: 44px; border: 1px solid transparent; border-radius: .4rem;
+  background: transparent; color: inherit; font-size: 1.35rem;
+}
+.ender-language-options {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: .6rem; padding: 0; margin: .85rem 0 0; list-style: none;
+}
+.ender-language-options button {
+  display: flex; align-items: center; gap: .5rem; width: 100%; min-height: 44px;
+  padding: .55rem .65rem; border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+  border-radius: .55rem; background: transparent; color: inherit; text-align: start;
+}
+.ender-language-options button:hover, .ender-language-options button[aria-current] {
+  border-color: var(--language-accent);
+  background: color-mix(in srgb, var(--language-accent) 15%, var(--language-surface));
+}
+.ender-language-options img { flex-shrink: 0; }
+.ender-language-name { min-width: 0; overflow-wrap: anywhere; }
+.ender-language-current { margin-inline-start: auto; color: var(--language-accent); }
+.ender-language button:focus-visible { outline: 2px solid var(--language-accent); outline-offset: 3px; }

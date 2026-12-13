@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Αγγλικά</text>
+  <text key="language.name.es">Ισπανικά</text>
+  <text key="language.name.fr">Γαλλικά</text>
+  <text key="language.name.it">Ιταλικά</text>
+  <text key="language.name.ja">Ιαπωνικά</text>
+  <text key="language.name.pt">Πορτογαλικά</text>
+  <text key="locale.selector.title">Επιλέξτε μια γλώσσα</text>
+  <text key="locale.selector.close">Κλείσιμο</text>
+  <text key="locale.selector.current">Τρέχουσα γλώσσα</text>
+</translations>

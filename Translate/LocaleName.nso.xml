@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Moka</text>
+  <text key="language.name.es">Moka</text>
+  <text key="language.name.fr">Pitsi</text>
+  <text key="language.name.it">Moka</text>
+  <text key="language.name.ja">Moka</text>
+  <text key="language.name.pt">Moka</text>
+  <text key="locale.selector.title">Moka ya Moka</text>
+  <text key="locale.selector.close">Moka</text>
+  <text key="locale.selector.current">Moka</text>
+</translations>

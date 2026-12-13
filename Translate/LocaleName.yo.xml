@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">awọn English</text>
+  <text key="language.name.es">Iṣakoso</text>
+  <text key="language.name.fr">awọn French</text>
+  <text key="language.name.it">Itọlu</text>
+  <text key="language.name.pt">awọn Portuguese</text>
+  <text key="locale.selector.title">Iṣakoso Iṣakoso Language</text>
+  <text key="locale.selector.close">Oṣu</text>
+  <text key="locale.selector.current">Iṣakoso Language</text>
+</translations>

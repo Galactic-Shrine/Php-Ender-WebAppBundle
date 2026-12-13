@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Ing Inggeris</text>
+  <text key="language.name.es">Spanyol</text>
+  <text key="language.name.fr">Perancis</text>
+  <text key="language.name.it">Ing Italia</text>
+  <text key="language.name.ja">Jepang</text>
+  <text key="language.name.pt">Ing Portugis</text>
+  <text key="locale.selector.title">Pilih ing bahasa</text>
+  <text key="locale.selector.close">Tembok</text>
+  <text key="locale.selector.current">Bahasa ing saat ini</text>
+</translations>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Ang Ingles</text>
+  <text key="language.name.es">Ang Espanyol</text>
+  <text key="language.name.fr">Ang French</text>
+  <text key="language.name.it">Ang Italiya</text>
+  <text key="language.name.ja">Ang Japan</text>
+  <text key="language.name.pt">Ang Portuguese</text>
+  <text key="locale.selector.title">Unsa ang dili</text>
+  <text key="locale.selector.close">Ang</text>
+  <text key="locale.selector.current">Ang dili kini</text>
+</translations>

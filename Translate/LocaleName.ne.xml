@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">अंग्रेजी</text>
+  <text key="language.name.es">स्पेनिश</text>
+  <text key="language.name.fr">फ्रेंच</text>
+  <text key="language.name.it">इटालियन</text>
+  <text key="language.name.ja">जापानी</text>
+  <text key="language.name.pt">पुर्तगालीको</text>
+  <text key="locale.selector.title">एक भाषा चुने</text>
+  <text key="locale.selector.close">निकट</text>
+  <text key="locale.selector.current">वर्तमान भाषा</text>
+</translations>

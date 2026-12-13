@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">انگريزي</text>
+  <text key="language.name.es">اسپاني</text>
+  <text key="language.name.fr">فرانس</text>
+  <text key="language.name.it">ايتاليا</text>
+  <text key="language.name.ja">جاپاني</text>
+  <text key="language.name.pt">پرتغالی</text>
+  <text key="locale.selector.title">هڪ زبان منتخب ڪريو</text>
+  <text key="locale.selector.close">قريب</text>
+  <text key="locale.selector.current">موجودہ زبان</text>
+</translations>

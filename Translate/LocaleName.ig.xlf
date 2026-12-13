@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ig" datatype="plaintext" original="LocaleName">
+    <body>
+      <trans-unit id="language.name.en"><source>English</source><target>English n&apos;ime</target></trans-unit>
+      <trans-unit id="language.name.es"><source>Spanish</source><target>Nkọwa</target></trans-unit>
+      <trans-unit id="language.name.fr"><source>French</source><target>French n&apos;ime</target></trans-unit>
+      <trans-unit id="language.name.it"><source>Italian</source><target>Ọnụ Italian</target></trans-unit>
+      <trans-unit id="language.name.pt"><source>Portuguese</source><target>Portugalsị</target></trans-unit>
+      <trans-unit id="locale.selector.title"><source>Choose a language</source><target>N&apos;ihi na a language</target></trans-unit>
+      <trans-unit id="locale.selector.close"><source>Close</source><target>Ntanetị</target></trans-unit>
+      <trans-unit id="locale.selector.current"><source>Current language</source><target>Ụbọchị Language</target></trans-unit>
+    </body>
+  </file>
+</xliff>

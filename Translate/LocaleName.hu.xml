@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Angol</text>
+  <text key="language.name.es">Spanyol</text>
+  <text key="language.name.fr">Francia</text>
+  <text key="language.name.it">Olasz</text>
+  <text key="language.name.ja">Japán</text>
+  <text key="language.name.pt">Portugál</text>
+  <text key="locale.selector.title">Válassza ki a nyelvet</text>
+  <text key="locale.selector.close">Bezárás</text>
+  <text key="locale.selector.current">Jelenlegi nyelv</text>
+</translations>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">อังกฤษ</text>
+  <text key="language.name.es">สเปน</text>
+  <text key="language.name.fr">ฝรั่งเศส</text>
+  <text key="language.name.it">อิตาลี</text>
+  <text key="language.name.ja">ญี่ปุ่น</text>
+  <text key="language.name.pt">โปรตุเกส</text>
+  <text key="locale.selector.title">เลือกภาษา</text>
+  <text key="locale.selector.close">ปิด</text>
+  <text key="locale.selector.current">ภาษาที่ใช้อยู่ในปัจจุบัน</text>
+</translations>

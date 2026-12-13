@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">የንግድ</text>
+  <text key="language.name.es">ስቴትስ</text>
+  <text key="language.name.fr">ቻይና</text>
+  <text key="language.name.it">የቴሌት</text>
+  <text key="language.name.ja">ጃፓን</text>
+  <text key="language.name.pt">ፎቶዎች</text>
+  <text key="locale.selector.title">የንግድ ያግኙ</text>
+  <text key="locale.selector.close">መኖሪያ ቤት</text>
+  <text key="locale.selector.current">የሙከራ ቋንቋዎች</text>
+</translations>

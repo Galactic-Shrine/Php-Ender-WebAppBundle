@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Engelsk</text>
+  <text key="language.name.es">Spansk</text>
+  <text key="language.name.fr">Fransk</text>
+  <text key="language.name.it">Italiensk</text>
+  <text key="language.name.ja">Japansk</text>
+  <text key="language.name.pt">Portugisisk</text>
+  <text key="locale.selector.title">Vælg et sprog</text>
+  <text key="locale.selector.close">Luk</text>
+  <text key="locale.selector.current">Nuværende sprog</text>
+</translations>

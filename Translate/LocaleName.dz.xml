@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="language.name.en">ཨིང་ལིཤ་ཁ</text>
+  <text key="language.name.es">ཨིས་པེ་ནིཤ་ཁ</text>
+  <text key="language.name.fr">ཕྲནཅ་ཁ</text>
+  <text key="language.name.it">ཨི་ཊ་ལི་ཡཱན་ཁ</text>
+  <text key="language.name.ja">ཇཱ་པཱ་ནིས་ཁ</text>
+  <text key="language.name.pt">པོར་ཅུ་གིས་ཁ</text>
+  <text key="locale.selector.title">སྐད་ཡིག་ཅིག་གདམ་ཁ་རྐྱབས།</text>
+  <text key="locale.selector.close">ཁ་བསྡམས།</text>
+  <text key="locale.selector.current">ད་ལྟོའི་སྐད་ཡིག</text>
+</translations>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Anglais</text>
+  <text key="language.name.es">Espagnol</text>
+  <text key="language.name.fr">Français</text>
+  <text key="language.name.it">Italien</text>
+  <text key="language.name.ja">Japonais</text>
+  <text key="language.name.pt">Portugais</text>
+  <text key="locale.selector.title">Choisir la langue</text>
+  <text key="locale.selector.close">Fermer</text>
+  <text key="locale.selector.current">Langue actuelle</text>
+</translations>

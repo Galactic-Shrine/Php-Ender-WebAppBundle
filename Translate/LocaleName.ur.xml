@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">انگریزی</text>
+  <text key="language.name.es">اندلس</text>
+  <text key="language.name.fr">فر انس</text>
+  <text key="language.name.it">اٹلي</text>
+  <text key="language.name.ja">جاپاني</text>
+  <text key="language.name.pt">فر انس</text>
+  <text key="locale.selector.title">زبان منتخب کريں</text>
+  <text key="locale.selector.close">بندکرو</text>
+  <text key="locale.selector.current">موجودہ زبان</text>
+</translations>

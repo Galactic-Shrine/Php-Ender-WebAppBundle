@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Англійская</text>
+  <text key="language.name.es">Іспанскі</text>
+  <text key="language.name.fr">Французскі</text>
+  <text key="language.name.it">Італія</text>
+  <text key="language.name.ja">Японскі</text>
+  <text key="language.name.pt">Португалія</text>
+  <text key="locale.selector.title">Выбраць мову</text>
+  <text key="locale.selector.close">Бліжэй</text>
+  <text key="locale.selector.current">Актуальны мова</text>
+</translations>

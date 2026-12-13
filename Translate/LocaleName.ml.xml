@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">ഇംഗ്ലീഷ്</text>
+  <text key="language.name.es">ഇസ്ലാമിക</text>
+  <text key="language.name.fr">ഫ്രാൻസ്</text>
+  <text key="language.name.it">ഇറ്റലിൽ</text>
+  <text key="language.name.ja">ജപ്പാൻ</text>
+  <text key="language.name.pt">പോർട്ടൻ</text>
+  <text key="locale.selector.title">ഒരു ഭാഷ തിരഞ്ഞെടുക്കുക</text>
+  <text key="locale.selector.close">അടുത്ത</text>
+  <text key="locale.selector.current">ഇപ്പോഴത്തെ ഭാഷ</text>
+</translations>

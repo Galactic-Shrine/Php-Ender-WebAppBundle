@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">ວິທະຍາໄລ</text>
+  <text key="language.name.es">ວິທະຍາໄລ</text>
+  <text key="language.name.fr">ວິທະຍາໄລ</text>
+  <text key="language.name.it">ອັດຕະໂນມັດ</text>
+  <text key="language.name.ja">ມິຖຸນາ</text>
+  <text key="language.name.pt">ການຝຶກອົບຮົມ</text>
+  <text key="locale.selector.title">ວິທີການເລືອກ</text>
+  <text key="locale.selector.close">ຫນ້າທໍາອິດ</text>
+  <text key="locale.selector.current">ລະຫັດ QR</text>
+</translations>

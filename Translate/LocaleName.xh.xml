@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">I-English</text>
+  <text key="language.name.es">I-Spanish</text>
+  <text key="language.name.fr">I-French</text>
+  <text key="language.name.it">I-Ithali</text>
+  <text key="language.name.pt">I-Portuguese</text>
+  <text key="locale.selector.title">Ukulinganisa iingcali</text>
+  <text key="locale.selector.close">Ukukhanyisa</text>
+  <text key="locale.selector.current">I-Language</text>
+</translations>

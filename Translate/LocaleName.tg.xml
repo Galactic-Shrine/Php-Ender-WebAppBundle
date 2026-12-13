@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="language.name.en">англисӣ</text>
+  <text key="language.name.es">испанӣ</text>
+  <text key="language.name.fr">франсузӣ</text>
+  <text key="language.name.it">италиявӣ</text>
+  <text key="language.name.ja">японӣ</text>
+  <text key="language.name.pt">португалӣ</text>
+  <text key="locale.selector.title">Забонро интихоб кунед</text>
+  <text key="locale.selector.close">Пӯшидан</text>
+  <text key="locale.selector.current">Забони ҷорӣ</text>
+</translations>

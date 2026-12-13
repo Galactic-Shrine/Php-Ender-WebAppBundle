@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="tk" datatype="plaintext" original="LocaleName">
+    <body>
+      <trans-unit id="language.name.en">
+        <source>language.name.en</source>
+        <target>iňlis dili</target>
+      </trans-unit>
+      <trans-unit id="language.name.es">
+        <source>language.name.es</source>
+        <target>ispan dili</target>
+      </trans-unit>
+      <trans-unit id="language.name.fr">
+        <source>language.name.fr</source>
+        <target>fransuz dili</target>
+      </trans-unit>
+      <trans-unit id="language.name.it">
+        <source>language.name.it</source>
+        <target>italýan dili</target>
+      </trans-unit>
+      <trans-unit id="language.name.ja">
+        <source>language.name.ja</source>
+        <target>ýapon dili</target>
+      </trans-unit>
+      <trans-unit id="language.name.pt">
+        <source>language.name.pt</source>
+        <target>portugal dili</target>
+      </trans-unit>
+      <trans-unit id="locale.selector.title">
+        <source>locale.selector.title</source>
+        <target>Dil saýlaň</target>
+      </trans-unit>
+      <trans-unit id="locale.selector.close">
+        <source>locale.selector.close</source>
+        <target>Ýap</target>
+      </trans-unit>
+      <trans-unit id="locale.selector.current">
+        <source>locale.selector.current</source>
+        <target>Häzirki dil</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

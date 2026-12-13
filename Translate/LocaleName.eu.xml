@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Ingelesa</text>
+  <text key="language.name.es">Espainieraz</text>
+  <text key="language.name.fr">Frantsesa</text>
+  <text key="language.name.it">Italiera</text>
+  <text key="language.name.ja">Japoniarra</text>
+  <text key="language.name.pt">Portugesa</text>
+  <text key="locale.selector.title">Aukeratu hizkuntza</text>
+  <text key="locale.selector.close">Itxi</text>
+  <text key="locale.selector.current">Uneko hizkuntza</text>
+</translations>

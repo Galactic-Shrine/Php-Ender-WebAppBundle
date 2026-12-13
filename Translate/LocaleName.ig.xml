@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">English n&apos;ime</text>
+  <text key="language.name.es">Nkọwa</text>
+  <text key="language.name.fr">French n&apos;ime</text>
+  <text key="language.name.it">Ọnụ Italian</text>
+  <text key="language.name.pt">Portugalsị</text>
+  <text key="locale.selector.title">N&apos;ihi na a language</text>
+  <text key="locale.selector.close">Ntanetị</text>
+  <text key="locale.selector.current">Ụbọchị Language</text>
+</translations>

@@ -1,0 +1,2 @@
+{% extends "Errors/Layout.odyssey" %}
+{% block ErrorCode %}default{% endblock %}

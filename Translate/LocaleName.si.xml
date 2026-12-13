@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">ඉංග් රීසි</text>
+  <text key="language.name.es">ස්පාඤ්ඤය</text>
+  <text key="language.name.fr">ප් රංශය</text>
+  <text key="language.name.it">ඉතාලියේ</text>
+  <text key="language.name.ja">ජපාන</text>
+  <text key="locale.selector.title">භාෂාව තෝරා ගන්න</text>
+  <text key="locale.selector.close">ළඟා</text>
+  <text key="locale.selector.current">වර්තමාන භාෂාව</text>
+</translations>

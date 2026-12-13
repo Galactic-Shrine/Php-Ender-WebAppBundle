@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Inggeris kajadian</text>
+  <text key="language.name.es">Lalakina</text>
+  <text key="language.name.fr">Perancis</text>
+  <text key="language.name.it">Lalakina</text>
+  <text key="language.name.ja">Jepang nyaéta</text>
+  <text key="language.name.pt">Demi sasatoan</text>
+  <text key="locale.selector.title">Pilihkeun hiji bahasa</text>
+  <text key="locale.selector.close">Jembatan</text>
+  <text key="locale.selector.current">Lalakina ayeuna</text>
+</translations>

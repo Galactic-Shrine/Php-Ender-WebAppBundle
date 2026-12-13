@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">Англиялық</text>
+  <text key="language.name.es">іспандық</text>
+  <text key="language.name.fr">Француздық</text>
+  <text key="language.name.it">Итальяндық</text>
+  <text key="language.name.ja">Япондық</text>
+  <text key="language.name.pt">Португалиялық</text>
+  <text key="locale.selector.title">Қандай бір язык</text>
+  <text key="locale.selector.close">Бiрiм</text>
+  <text key="locale.selector.current">ҚазАқпарат</text>
+</translations>

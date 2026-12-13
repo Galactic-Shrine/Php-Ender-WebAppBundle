@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="language.name.en">ਇਲੈਕਟ੍ਰਿਕ</text>
+  <text key="language.name.es">ਇਲੈਕਟ੍ਰਿਕ</text>
+  <text key="language.name.fr">ਫਾਰਮੂਲਾ</text>
+  <text key="language.name.it">ਟੈਟੂ</text>
+  <text key="language.name.ja">ਜਪਾਨ</text>
+  <text key="language.name.pt">ਪੋਸਟਿਕ</text>
+  <text key="locale.selector.title">ਇੱਕ भाषा ਚੁਣੋ</text>
+  <text key="locale.selector.close">ਆਵਾਜਾਈ</text>
+  <text key="locale.selector.current">ਨਵੀਨਤਾ ਨਵੀਨਤਾ</text>
+</translations>
