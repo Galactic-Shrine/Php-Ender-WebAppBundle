@@ -1,38 +1,42 @@
-# WebAppBundle
+<p align="center"><img src=".github/Images/EnderFramework.png" width="420" alt="Bannière Ender Framework, lettrage argenté et orbite violette" /></p>
 
-Part of Galactic-Shrine Ender Framework alpha.7. See `../Php-Ender-Documentation/WEBAPP-ODYSSEY.md` in the Documentation project.
+<h1 align="center"><img src=".github/Images/Favicon.png" width="36" height="36" align="middle" alt="Emblème violet d’Ender Framework" /> Galactic Shrine Ender WebAppBundle</h1>
 
-Composer charge les classes de `GalacticShrine\Ender\WebAppBundle\` depuis `src/`. Les vues Odyssey (`Templates/`), les catalogues (`Translate/`) et les ressources du sélecteur (`resources/language-selector/`) restent à la racine du package, que celui-ci soit installé depuis une archive ou lié par Composer.
+<p align="center"><strong>Nom court</strong> Ender WebAppBundle<br />
+<strong>Acronyme</strong> G.S.E.W.A.B.<br />
+<strong>Langage</strong> PHP 8.4 minimum<br />
+<strong>Dépôt</strong> Php-Ender-WebAppBundle<br />
+<strong>Paquet Composer</strong> ender/webapp-bundle</p>
 
-## Pages d’erreur publiques
+<p align="center"><a href="README.en.md">English</a> | <strong>Français</strong></p>
 
-`WebKernel` rend en production les erreurs natives 4xx et 5xx négociées en HTML. Il utilise d’abord la vue `Errors/<statut>.odyssey` sous la racine Odyssey de l’application, puis la vue dédiée du package, `Default.odyssey` et enfin le HTML minimal. Les vues Odyssey du package partagent `Templates/Errors/Layout.odyssey` et utilisent les libellés publics des catalogues Ender. Une application qui utilise directement `WebAppFactory` peut appeler `EnablePublicErrorPages()` lors de son démarrage en production. [Configuration et exemple Odyssey](../Php-Ender-Documentation/WEBAPP-ODYSSEY.md#pages-derreur-publiques)
+<p align="center">
+  <img src="https://img.shields.io/badge/Statut-Alpha-805500?style=flat-square" alt="Statut · Alpha" />
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/Licence-BSD--3--Clause-21604A?style=flat-square" alt="Licence · BSD-3-Clause" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:START -->
+  <a href="#contributeurs"><img src="https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square" alt="All Contributors" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:END -->
+</p>
 
-Les 37 vues dédiées couvrent les statuts attribués et en usage au 13 décembre 2026. [Registre IANA des statuts HTTP](https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml)
+<p align="center">Ender WebAppBundle intègre le rendu Odyssey TE aux applications Web Ender. <a name="pages-derreur-publiques"></a>Il propose <a href="Templates/Errors">37 vues d’erreur personnalisables</a> et une vue générique qui conserve le code HTTP, y compris pour les statuts réservés. Son sélecteur de langue est accessible au clavier et mémorise le choix du visiteur en session sans changer l’adresse de la page. <strong>Ce projet est en version alpha et n’est pas destiné à la production.</strong></p>
 
-| Série | Vues dédiées | Statuts pris en charge par la vue générique en l’absence de vue du projet |
-|---|---|---|
-| 4xx | 400, 401, 403–417, 421–426, 428, 429, 431, 451 | 402 réservé, 418 inutilisé et réservé, 419–420, 427, 430, 432–450 et 452–499 non attribués |
-| 5xx | 500–508, 511 | 510 obsolète, 509 et 512–599 non attribués |
+<h2 align="center"><a name="contributeurs"></a>Contributeurs</h2>
 
-La vue générique reprend le code HTTP réel de la réponse. Le 402 reste réservé à un usage futur d’après sa définition, et le 418 est réservé avec le libellé `(Unused)`. [RFC 9110, sections 15.5.3 et 15.5.19](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.5.3)
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4&amp;s=80" width="80" alt=""/><br/><strong>GS Kizuna</strong></a><br/>
+        <a href="https://github.com/Galactic-Shrine/Php-Ender-WebAppBundle/commits?author=GsKizuna" title="Code">💻 Code</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
 
-## Choix de la langue dans une session Web
+<h2 align="center">Licences</h2>
 
-`LocaleSelector` reçoit la liste des langues activées et une fabrique de `SessionManager`. La variante `Local()` utilise le stockage de sessions sur fichiers, hors de la racine publique. Choisir un nom de cookie distinct par application et un cookie `__Host-` sécurisé en HTTPS.
-
-Appeler `Handle()` avant le noyau Web et résoudre la locale à partir de `LocaleSelector::ATTRIBUTE`, puis de la préférence applicative et du défaut configuré. Le template Odyssey appelle `{{ locale | language_selector }}`. Le thème actif peut définir `--locale-accent`, `--locale-surface` et `--locale-text`. La politique CSP de la page autorise ses ressources locales (`style-src`, `script-src`, `img-src`) et `form-action 'self'`.
-
-Le composant réserve `POST /_locale` et les ressources fixes sous `/_locale/`. La sélection exige une requête de même origine et redirige vers un chemin local. La session ne contient que la préférence de langue, et le composant ne crée de session qu’après une sélection valide. Le HTML est servi en cache privé sans stockage. Les API sans état utilisent leur noyau habituel.
-
-Les notices Bootstrap Icons et flag-icons sont fournies dans `resources/language-selector/`, avec les SVG de la liste de langues d’origine.
-
-Chaque choix affiche le nom traduit dans la langue de l’interface, suivi du libellé natif de l’application entre parenthèses. Le sélecteur charge les catalogues JSON `Translate/LocaleName.<langue>.json`. Pour une autre langue, le composant utilise Intl si disponible, puis le nom fourni par l’application.
-
-Le JSON est la source de référence du domaine `LocaleName`. Le package livre aussi les mêmes catalogues en `.yaml`, `.xml` et `.xlf` (XLIFF 1.2). Pour charger une représentation séparément, utiliser `TextManager::loadDirectory()` avec le domaine `LocaleName` et l’extension choisie. Les appels utilisant le domaine historique `locale-name` peuvent passer `domainAliases: ['LocaleName' => 'locale-name']`. YAML utilise `ext-yaml`, et XML et XLIFF utilisent `ext-dom`.
-
-Après une modification du JSON, régénérer les trois formats depuis la racine du dépôt.
-
-```sh
-php tools/generate-locale-catalogues.php
-```
+<p align="center">Ender WebAppBundle · <a href="LICENSE.md">BSD-3-Clause</a><br />
+Icône de traduction de Bootstrap Icons · <a href="resources/language-selector/LICENSE-bootstrap-icons.txt">MIT</a><br />
+Drapeaux de flag-icons · <a href="resources/language-selector/LICENSE-flag-icons.txt">MIT</a></p>
